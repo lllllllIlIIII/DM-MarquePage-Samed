@@ -2,7 +2,7 @@ import { FlatList, StyleSheet } from 'react-native';
 
 import CarteLivre from '@/components/CarteLivre';
 import { Livre } from '@/types/livre';
-import donnees from '../../server/db.seed.json';
+import donnees from '../../../server/db.seed.json';
 
 const livres = donnees.livres as Livre[];
 
