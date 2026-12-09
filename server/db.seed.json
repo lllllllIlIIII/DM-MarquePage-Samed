@@ -1,0 +1,30 @@
+{
+  "utilisateurs": [
+    { "id": 1, "prenom": "Luc", "nom": "Martin" },
+    { "id": 2, "prenom": "Jean", "nom": "Dubois" },
+    { "id": 3, "prenom": "Max", "nom": "Lambert" }
+  ],
+  "livres": [
+    { "id": 1, "titre": "L'Étranger", "auteur": "Albert Camus", "genre": "ROMAN", "nbPages": 184, "statut": "LU", "utilisateurId": 1 },
+    { "id": 2, "titre": "1984", "auteur": "George Orwell", "genre": "SF", "nbPages": 376, "statut": "EN_COURS", "utilisateurId": 1 },
+    { "id": 3, "titre": "Le Petit Prince", "auteur": "Antoine de Saint-Exupéry", "genre": "ROMAN", "nbPages": 96, "statut": "LU", "utilisateurId": 2 },
+    { "id": 4, "titre": "Les Misérables", "auteur": "Victor Hugo", "genre": "ROMAN", "nbPages": 1900, "statut": "A_LIRE", "utilisateurId": 2 },
+    { "id": 5, "titre": "Dune", "auteur": "Frank Herbert", "genre": "SF", "nbPages": 828, "statut": "EN_COURS", "utilisateurId": 3 },
+    { "id": 6, "titre": "Sapiens : Une brève histoire de l'humanité", "auteur": "Yuval Noah Harari", "genre": "ESSAI", "nbPages": 512, "statut": "A_LIRE", "utilisateurId": 3 },
+    { "id": 7, "titre": "L'Alchimiste", "auteur": "Paulo Coelho", "genre": "ROMAN", "nbPages": 192, "statut": "LU", "utilisateurId": 3 },
+    { "id": 8, "titre": "Cent ans de solitude", "auteur": "Gabriel García Márquez", "genre": "ROMAN", "nbPages": 480, "statut": "EN_COURS", "utilisateurId": 1 }
+  ],
+  "sessions": [
+    { "id": 1, "livreId": 1, "date": "2026-10-05", "pagesLues": 90 },
+    { "id": 2, "livreId": 1, "date": "2026-10-07", "pagesLues": 94 },
+    { "id": 3, "livreId": 2, "date": "2026-11-20", "pagesLues": 60 },
+    { "id": 4, "livreId": 2, "date": "2026-11-28", "pagesLues": 75 },
+    { "id": 5, "livreId": 3, "date": "2026-09-14", "pagesLues": 96 },
+    { "id": 6, "livreId": 5, "date": "2026-11-02", "pagesLues": 120 },
+    { "id": 7, "livreId": 5, "date": "2026-11-15", "pagesLues": 80 },
+    { "id": 8, "livreId": 5, "date": "2026-12-01", "pagesLues": 100 },
+    { "id": 9, "livreId": 7, "date": "2026-10-18", "pagesLues": 100 },
+    { "id": 10, "livreId": 7, "date": "2026-10-19", "pagesLues": 92 },
+    { "id": 11, "livreId": 8, "date": "2026-12-03", "pagesLues": 45 }
+  ]
+}
