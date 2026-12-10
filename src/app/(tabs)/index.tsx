@@ -1,4 +1,5 @@
-import { FlatList, StyleSheet } from 'react-native';
+import { Link } from 'expo-router';
+import { FlatList, Pressable, StyleSheet } from 'react-native';
 
 import CarteLivre from '@/components/CarteLivre';
 import { Livre } from '@/types/livre';
@@ -12,7 +13,13 @@ export default function Bibliotheque() {
       style={styles.liste}
       data={livres}
       keyExtractor={(item) => String(item.id)}
-      renderItem={({ item }) => <CarteLivre livre={item} />}
+      renderItem={({ item }) => (
+        <Link href={`/livres/${item.id}`} asChild>
+          <Pressable>
+            <CarteLivre livre={item} />
+          </Pressable>
+        </Link>
+      )}
     />
   );
 }
